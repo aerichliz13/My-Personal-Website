@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Aerich</title>
+
+<style>
+:root {
+    --navy: #102A56;
+    --royal: #2457C5;
+    --ocean: #3688D9;
+    --sky: #75C5F2;
+    --ice: #DCEEFF;
+    --white: #F7FBFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg,
+        var(--navy),
+        var(--royal),
+        var(--ocean),
+        var(--sky));
+    min-height: 100vh;
+    padding: 35px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 1050px;
+    background: var(--white);
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px #102A5655;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--white);
+}
+
+.logo {
+    color: var(--navy);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--sky);
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--navy);
+    padding: 11px 17px;
+    border-radius: 25px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--royal);
+    color: white;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 65px 8%;
+    background: linear-gradient(120deg,
+        var(--white),
+        var(--ice));
+}
+
+.text {
+    flex: 1;
+}
+
+.small-title {
+    color: var(--ocean);
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.text h1 {
+    color: var(--navy);
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.text h2 {
+    color: var(--royal);
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.text p {
+    color: #53677F;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 470px;
+}
+
+.photo {
+    flex: 0 0 40%;
+    text-align: center;
+}
+
+.photo img {
+    width: 100%;
+    max-width: 330px;
+    height: 400px;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 170px 170px 35px 35px;
+    border: 9px solid white;
+    box-shadow: 0 15px 35px #102A5633;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.primary {
+    color: white;
+    background: var(--royal);
+}
+
+.secondary {
+    color: var(--royal);
+    border: 2px solid var(--royal);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: var(--navy);
+    color: white;
+}
+
+.bottom {
+    background: var(--navy);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.bottom p {
+    font-size: 14px;
+    color: var(--sky);
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 45px 25px;
+    }
+
+    .photo img {
+        max-width: 240px;
+        height: 290px;
+    }
+
+    .text p {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <div class="logo">AERICH<span>.</span></div>
+
+    <nav>
+        <a href="index.html" class="active">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="text">
+
+        <div class="small-title">
+            ✦ WELCOME TO MY WEBSITE ✦
+        </div>
+
+        <h1>Hi, I'm Aerich!</h1>
+
+        <h2>Aleezah Rich B. Avelino</h2>
+
+        <p>
+            Welcome to my personal website!
+            If you want to get in touch or learn
+            more about me, you can click the
+            buttons below!
+        </p>
+
+        <div class="hero-buttons">
+            <a href="about.html" class="btn primary">
+                ABOUT ME →
+            </a>
+
+            <a href="contact.html" class="btn secondary">
+                CONTACT ME
+            </a>
+        </div>
+
+    </div>
+
+    <div class="photo">
+        <img src="profile.png" alt="Aerich's Photo">
+    </div>
+
+</section>
+
+<div class="bottom">
+    <p>© 2026 | Made with love by Aerich 💙</p>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me | Aerich</title>
+
+<style>
+:root {
+    --navy: #102A56;
+    --royal: #2457C5;
+    --ocean: #3688D9;
+    --sky: #75C5F2;
+    --ice: #DCEEFF;
+    --white: #F7FBFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg,
+        var(--navy),
+        var(--royal),
+        var(--ocean),
+        var(--sky));
+    padding: 35px 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 950px;
+    background: var(--white);
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px #102A5655;
+}
+
+header {
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--navy);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--sky);
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--navy);
+    padding: 11px 16px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--royal);
+    color: white;
+}
+
+.hero {
+    background: linear-gradient(120deg,
+        var(--navy),
+        var(--royal),
+        var(--ocean),
+        var(--sky));
+    padding: 65px 25px;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: var(--ice);
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.content {
+    padding: 55px 8%;
+}
+
+.heading {
+    color: var(--navy);
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    background: var(--ice);
+    border: 1px solid #C3DDF5;
+    border-radius: 22px;
+    padding: 25px;
+    margin-bottom: 22px;
+    transition: .3s;
+}
+
+.contact-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 10px 25px #2457C533;
+}
+
+.icon {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+    background: var(--royal);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    font-size: 28px;
+}
+
+.details h2 {
+    color: var(--ocean);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.details p {
+    color: var(--navy);
+    font-size: 20px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.note {
+    text-align: center;
+    color: #53677F;
+    font-size: 14px;
+    margin-top: 25px;
+    line-height: 1.6;
+}
+
+footer {
+    background: var(--navy);
+    color: var(--sky);
+    padding: 23px;
+    text-align: center;
+}
+
+@media(max-width:650px) {
+    header {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .content {
+        padding: 40px 22px;
+    }
+
+    .contact-card {
+        padding: 19px;
+        gap: 15px;
+    }
+
+    .icon {
+        width: 52px;
+        height: 52px;
+        font-size: 23px;
+    }
+
+    .details p {
+        font-size: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <div class="logo">AERICH<span>.</span></div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html" class="active">CONTACT</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Let's Connect!</h1>
+
+    <p>
+        Thank you for visiting my website!<br>
+        Here are some ways to get in touch with me.
+    </p>
+
+</section>
+
+<section class="content">
+
+    <h1 class="heading">CONTACT INFORMATION</h1>
+
+    <div class="contact-card">
+
+        <div class="icon">☎</div>
+
+        <div class="details">
+            <h2>CONTACT NUMBER</h2>
+            <p>09325137466</p>
+        </div>
+
+    </div>
+
+    <div class="contact-card">
+
+        <div class="icon">✉</div>
+
+        <div class="details">
+            <h2>EMAIL ADDRESS</h2>
+            <p>avelinoarich@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="contact-card">
+
+        <div class="icon">f</div>
+
+        <div class="details">
+            <h2>FACEBOOK</h2>
+            <p>Aleezah Rich B. Avelino</p>
+        </div>
+
+    </div>
+
+    <p class="note">
+        Thank you for taking the time to visit my
+        personal website! 💙
+    </p>
+
+</section>
+
+<footer>
+    © 2026 | Made with love by Aerich 💙
+</footer>
+
+</div>
+
+</body>
+</html>

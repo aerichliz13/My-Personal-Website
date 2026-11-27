@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me | Aerich</title>
+
+<style>
+:root {
+    --navy: #102A56;
+    --royal: #2457C5;
+    --ocean: #3688D9;
+    --sky: #75C5F2;
+    --ice: #DCEEFF;
+    --white: #F7FBFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg,
+        var(--navy),
+        var(--royal),
+        var(--ocean),
+        var(--sky));
+    min-height: 100vh;
+    padding: 35px 15px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: var(--white);
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px #102A5655;
+}
+
+header {
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--navy);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--sky);
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--navy);
+    padding: 11px 16px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--royal);
+    color: white;
+}
+
+.intro {
+    background: linear-gradient(120deg,
+        var(--navy),
+        var(--royal),
+        var(--ocean));
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.intro img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 35%;
+    border: 6px solid var(--sky);
+    margin-bottom: 20px;
+}
+
+.intro h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: var(--ice);
+    font-size: 17px;
+}
+
+.content {
+    padding: 45px 7%;
+}
+
+.heading {
+    color: var(--navy);
+    font-size: 30px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.info {
+    background: var(--ice);
+    border: 1px solid #C3DDF5;
+    border-radius: 20px;
+    padding: 25px;
+    transition: .3s;
+}
+
+.info:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px #2457C533;
+}
+
+.info h2 {
+    color: var(--ocean);
+    font-size: 19px;
+    margin-bottom: 13px;
+}
+
+.info p {
+    color: var(--navy);
+    font-size: 17px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.motto {
+    grid-column: span 2;
+    background: linear-gradient(120deg,
+        var(--royal),
+        var(--ocean));
+}
+
+.motto h2,
+.motto p {
+    color: white;
+}
+
+footer {
+    background: var(--navy);
+    color: var(--sky);
+    text-align: center;
+    padding: 23px;
+}
+
+@media(max-width:650px) {
+    header {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .motto {
+        grid-column: span 1;
+    }
+
+    .intro h1 {
+        font-size: 29px;
+    }
+
+    .content {
+        padding: 35px 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <div class="logo">AERICH<span>.</span></div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html" class="active">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+</header>
+
+<section class="intro">
+
+    <img src="profile.png" alt="My Profile">
+
+    <h1>Get to Know Me!</h1>
+
+    <p>A little introduction about myself ✨</p>
+
+</section>
+
+<section class="content">
+
+    <h1 class="heading">ABOUT ME</h1>
+
+    <div class="cards">
+
+        <div class="info">
+            <h2>👤 MY NAME</h2>
+            <p>Aleezah Rich B. Avelino</p>
+        </div>
+
+        <div class="info">
+            <h2>🎂 MY AGE</h2>
+            <p>14 years old</p>
+        </div>
+
+        <div class="info">
+            <h2>🎂 MY BIRTHDAY</h2>
+            <p>June 13, 2012</p>
+        </div>
+
+        <div class="info">
+            <h2>📍 MY ADDRESS</h2>
+            <p>Davao City, Philippines</p>
+        </div>
+
+        <div class="info">
+            <h2>✨ MY TALENT</h2>
+            <p>
+                I'm good with numbers, but I'm
+                still figuring out what my talents
+                actually are.
+            </p>
+        </div>
+
+        <div class="info">
+            <h2>🎧 MY HOBBIES</h2>
+            <p>
+                Reading manhwa, watching anime,
+                drawing, and listening to music.
+            </p>
+        </div>
+
+        <div class="info motto">
+            <h2>💙 MY LIFE MOTTO</h2>
+            <p>
+                "Do your best and God will do the rest."
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 | Made with love by Aerich 💙
+</footer>
+
+</div>
+
+</body>
+</html>
